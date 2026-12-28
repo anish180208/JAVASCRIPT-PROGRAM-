@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <style>
+        body {
+            background-color: #fff7e6;
+            font-family: Arial;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #e67e22;
+        }
+
+        h3 {
+            color: #444;
+            background-color: #ffffff;
+            padding: 12px;
+            margin: 15px auto;
+            max-width: 400px;
+            border-left: 5px solid #f39c12;
+        }
+
+        h2 {
+            color: #ffffff;
+            background-color: #27ae60;
+            padding: 15px;
+            max-width: 370px;
+            margin: 20px auto;
+            border-radius: 8px;
+        }
+
+        span {
+            color: #16a085;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1 id="title">Simple Calculator</h1>
+
+    <h3>First Number: <span id="n1"></span></h3>
+    <h3>Second Number: <span id="n2"></span></h3>
+    <h2>Answer: <span id="ans"></span></h2>
+
+    <script>
+
+        let a = Number(prompt("Enter First Number:"));
+        let b = Number(prompt("Enter Second Number:"));
+
+        let choice = Number(prompt(
+            "1. Addition\n" +
+            "2. Subtraction\n" +
+            "3. Multiplication\n" +
+            "4. Division\n" +
+            "5. Modulus"
+        ));
+
+        document.getElementById("n1").innerHTML = a;
+        document.getElementById("n2").innerHTML = b;
+
+        switch (choice) {
+
+            case 1:
+                document.getElementById("title").innerHTML = "Addition";
+                document.getElementById("ans").innerHTML = a + b;
+                break;
+
+            case 2:
+                document.getElementById("title").innerHTML = "Subtraction";
+                document.getElementById("ans").innerHTML = a - b;
+                break;
+
+            case 3:
+                document.getElementById("title").innerHTML = "Multiplication";
+                document.getElementById("ans").innerHTML = a * b;
+                break;
+
+            case 4:
+                document.getElementById("title").innerHTML = "Division";
+                document.getElementById("ans").innerHTML =
+                    b != 0 ? a / b : "Cannot divide by zero";
+                break;
+
+            case 5:
+                document.getElementById("title").innerHTML = "Modulus";
+                document.getElementById("ans").innerHTML =
+                    b != 0 ? a % b : "Not possible";
+                break;
+
+            default:
+                document.getElementById("title").innerHTML = "Invalid Choice";
+                document.getElementById("ans").innerHTML = "Select 1 to 5";
+        }
+
+    </script>
+
+</body>
+
+</html>
