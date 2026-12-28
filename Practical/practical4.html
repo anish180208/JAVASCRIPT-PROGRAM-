@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+
+    <style>
+        body {
+            background-color: #241332;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #ff79c6;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            background-color: #49265e;
+            color: #f1c40f;
+            padding: 14px;
+            margin: 25px auto 15px;
+            max-width: 450px;
+            border-radius: 10px;
+        }
+
+        p {
+            background-color: #382047;
+            padding: 14px;
+            margin: 12px auto;
+            max-width: 420px;
+            border-left: 5px solid #ff79c6;
+            border-radius: 6px;
+        }
+
+        span {
+            color: #f1c40f;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Student Grade Calculator</h1>
+
+    <h2>Student Result</h2>
+
+    <p>Student Name: <span id="name"></span></p>
+    <p>Student Marks: <span id="marks"></span></p>
+    <p>Grade: <span id="grade"></span></p>
+    <p>Result: <span id="result"></span></p>
+
+    <script>
+
+        let student = prompt("Enter Student Name:");
+        let marks = Number(prompt("Enter Student Marks:"));
+
+        document.getElementById("name").innerHTML = student;
+        document.getElementById("marks").innerHTML = marks;
+
+        if (marks < 0 || marks > 100) {
+            document.getElementById("grade").innerHTML = "Invalid";
+            document.getElementById("result").innerHTML = "Invalid Marks";
+        }
+
+        else if (marks >= 90) {
+            document.getElementById("grade").innerHTML = "A+";
+            document.getElementById("result").innerHTML = "Pass";
+        }
+
+        else if (marks >= 80) {
+            document.getElementById("grade").innerHTML = "A";
+            document.getElementById("result").innerHTML = "Pass";
+        }
+
+        else if (marks >= 70) {
+            document.getElementById("grade").innerHTML = "B";
+            document.getElementById("result").innerHTML = "Pass";
+        }
+
+        else if (marks >= 60) {
+            document.getElementById("grade").innerHTML = "C";
+            document.getElementById("result").innerHTML = "Pass";
+        }
+
+        else if (marks >= 35) {
+            document.getElementById("grade").innerHTML = "D";
+            document.getElementById("result").innerHTML = "Pass";
+        }
+
+        else {
+            document.getElementById("grade").innerHTML = "F";
+            document.getElementById("result").innerHTML = "Fail";
+        }
+
+    </script>
+
+</body>
+
+</html>

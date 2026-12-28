@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill Calculator</title>
+
+    <style>
+        body {
+            background-color: #171717;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 25px;
+        }
+
+        h1 {
+            color: #ff8c00;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            background-color: #303030;
+            color: #00e5ff;
+            padding: 13px;
+            max-width: 450px;
+            margin: 25px auto 15px;
+            border-radius: 5px;
+        }
+
+        p {
+            background-color: #252525;
+            color: #eeeeee;
+            padding: 13px;
+            max-width: 420px;
+            margin: 10px auto;
+            border-bottom: 2px solid #ff8c00;
+            border-radius: 5px;
+        }
+
+        span {
+            color: #00e5ff;
+            font-weight: bold;
+        }
+
+        #final {
+            color: #ff8c00;
+            font-size: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Shopping Bill</h1>
+
+    <h2>Customer Details</h2>
+
+    <p>Customer Name: <span id="name"></span></p>
+    <p>Product Name: <span id="product"></span></p>
+    <p>Quantity: <span id="qty"></span></p>
+    <p>Price: ₹<span id="price"></span></p>
+
+    <h2>Bill Details</h2>
+
+    <p>Total Amount: ₹<span id="total"></span></p>
+    <p>Discount: ₹<span id="discount"></span></p>
+    <p>Final Bill: ₹<span id="final"></span></p>
+
+    <script>
+
+        let name = prompt("Enter Customer Name:");
+        let product = prompt("Enter Product Name:");
+        let qty = Number(prompt("Enter Quantity:"));
+        let price = Number(prompt("Enter Price:"));
+
+        let total = qty * price;
+        let discount = 0;
+
+        if (total >= 5000) {
+            discount = total * 10 / 100;
+        }
+        else if (total >= 2000) {
+            discount = total * 5 / 100;
+        }
+
+        let finalBill = total - discount;
+
+        document.getElementById("name").innerHTML = name;
+        document.getElementById("product").innerHTML = product;
+        document.getElementById("qty").innerHTML = qty;
+        document.getElementById("price").innerHTML = price;
+
+        document.getElementById("total").innerHTML = total;
+        document.getElementById("discount").innerHTML = discount;
+        document.getElementById("final").innerHTML = finalBill;
+
+    </script>
+
+</body>
+
+</html>

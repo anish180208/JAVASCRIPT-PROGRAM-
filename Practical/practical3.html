@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Swapping</title>
+
+    <style>
+        body {
+            background-color: #202020;
+            color: #eeeeee;
+            font-family: Consolas, monospace;
+            text-align: center;
+            padding: 25px;
+        }
+
+        h1 {
+            color: #f9d342;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            background-color: #343434;
+            color: #00ff99;
+            padding: 14px;
+            margin: 25px auto 12px;
+            max-width: 430px;
+            border-bottom: 3px solid #f9d342;
+        }
+
+        p {
+            background-color: #292929;
+            color: #ffffff;
+            padding: 13px;
+            margin: 10px auto;
+            max-width: 400px;
+            border: 1px solid #555555;
+            border-radius: 4px;
+        }
+
+        span {
+            color: #00ff99;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Swapping of Two Numbers</h1>
+
+    <h2>Before Swapping</h2>
+
+    <p>First Number: <span id="n1"></span></p>
+    <p>Second Number: <span id="n2"></span></p>
+
+    <h2>After Swapping</h2>
+
+    <p>First Number: <span id="a"></span></p>
+    <p>Second Number: <span id="b"></span></p>
+
+    <script>
+
+        let x = Number(prompt("Enter First Number:"));
+        let y = Number(prompt("Enter Second Number:"));
+
+        document.getElementById("n1").innerHTML = x;
+        document.getElementById("n2").innerHTML = y;
+
+        let temp = x;
+
+        x = y;
+        y = temp;
+
+        document.getElementById("a").innerHTML = x;
+        document.getElementById("b").innerHTML = y;
+
+    </script>
+
+</body>
+
+</html>
