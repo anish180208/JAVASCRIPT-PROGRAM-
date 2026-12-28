@@ -1,5 +1,5 @@
-<img width="726" height="395" alt="practical2 additon" src="https://github.com/user-attachments/assets/5ab02ebb-c7ad-447d-83d4-7740b8e713af" />
 <img width="562" height="886" alt="practical1" src="https://github.com/user-attachments/assets/144efeae-33f9-471e-a353-e965ff5780a2" />
+<img width="726" height="395" alt="practical2 additon" src="https://github.com/user-attachments/assets/5ab02ebb-c7ad-447d-83d4-7740b8e713af" />
 <img width="718" height="395" alt="practical2 subtraction" src="https://github.com/user-attachments/assets/fcc915ec-77b1-45ec-8c74-8a75b7a7592c" />
 <img width="627" height="401" alt="practical2 multiplication" src="https://github.com/user-attachments/assets/972419af-d78c-4619-aed8-9637c1b38686" />
 <img width="811" height="437" alt="practical2 modulus" src="https://github.com/user-attachments/assets/9f30df80-a293-44a1-8812-048d9fae8578" />
